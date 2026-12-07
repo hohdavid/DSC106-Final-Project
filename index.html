@@ -308,12 +308,12 @@ void main() {
   <nav class="topbar glass" aria-label="Story navigation">
     <a class="brand" href="#top">Landscape change from orbit</a>
     <ol class="stops" id="stops"></ol>
-    <fieldset class="bands"><legend class="visually-hidden">Image type</legend><div class="segmented"><label><input type="radio" name="bands" value="true"><span>Natural<span class="long"> color</span></span></label><label><input type="radio" name="bands" value="false" checked><span>False<span class="short-hide"> color</span><span class="long"> · 7-2-1</span></span></label></div></fieldset>
+    <fieldset class="bands"><legend class="visually-hidden">Image type</legend><div class="segmented"><label><input type="radio" name="bands" value="true" checked><span>Natural<span class="long"> color</span></span></label><label><input type="radio" name="bands" value="false"><span>False<span class="short-hide"> color</span><span class="long"> · 7-2-1</span></span></label></div></fieldset>
   </nav>
 </div>
 <div class="stage">
   <section class="frame" id="frame" aria-label="Satellite image comparison">
-    <div id="viewer" class="viewer"><img class="fallback" src="assets/dixie-2021-09-21-false.jpg" alt="MODIS false-color image of the Dixie Fire region on September 21, 2021"></div>
+    <div id="viewer" class="viewer"><img class="fallback" src="assets/dixie-2021-09-21-true.jpg" alt="MODIS natural-color image of the Dixie Fire region on September 21, 2021"></div>
     <div class="image-label left" id="left-label"></div><div class="image-label right" id="right-label"></div>
     <div class="zoom-controls" aria-label="Image zoom controls"><button id="zoom-in" type="button" aria-label="Zoom in">+</button><button id="zoom-out" type="button" aria-label="Zoom out">−</button><button id="zoom-reset" type="button">Reset</button></div>
   </section>
@@ -328,7 +328,7 @@ void main() {
       <input id="divider" type="range" min="0" max="100" value="50" aria-valuetext="50% left image">
       <span>Zoom: +/−, pinch, or Ctrl/⌘ + scroll · Shift-drag to pan</span>
     </div>
-    <div id="color-key" class="color-key" aria-label="False color key">
+    <div id="color-key" class="color-key" aria-label="False color key" hidden>
       <span class="key-title">False color key · click one or more to isolate</span>
       <ul id="key-list"></ul>
       <button id="key-clear" class="key-clear" type="button" hidden>Show all colors</button>
